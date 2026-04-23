@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+env/
+.venv/
+.env
+
+# SQLite DB (never commit the live database)
+backend/reflectai.db
+backend/reflectai.db-shm
+backend/reflectai.db-wal
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Generated files
+backend/uploads/
+backend/annotated/
+backend/reports/
+backend/yolov8n.pt
+backend/weights/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test artifacts
+backend/test_reflectai.db
+backend/.pytest_cache/
+backend/test_pipeline.py
+
+# Root-level dataset / model files (not part of the web app)
+reflectai.db
+yolov8n.pt
+*.pt
+data.yaml
+train/
+test/
+valid/
+README.dataset.txt
+README.roboflow.txt
